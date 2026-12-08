@@ -14,8 +14,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "MotionTagSDK",
-            url: "https://mtbetatesting.web.app/archive_8.1.2_2026100501.zip",
-            checksum: "79facc74409f4bcaf80ceb55fd4b86cd2668c2b07dfff438f6b2522a5ee98963"
+            url: "https://mtbetatesting.web.app/archive_8.1.5_2026120801.zip",
+            checksum: "6738dbf1a5f7204508f3fde601d04a39d48bc3f30da405e6a77ddc6f102d9897"
         )
     ]
 )
