@@ -4642,7 +4642,7 @@
     {
       "filePath": "\/Users\/kian\/projects\/ios\/motiontag-sdk-ios\/MotionTagSDK\/Storage\/Keychain\/TokenTransmissionGuard.swift",
       "kind": "BooleanLiteral",
-      "offset": 1602,
+      "offset": 1578,
       "length": 5,
       "value": "false"
     },
@@ -4747,49 +4747,49 @@
     {
       "filePath": "\/Users\/kian\/projects\/ios\/motiontag-sdk-ios\/MotionTagSDK\/Location\/General\/GeneralLocationManager.swift",
       "kind": "StringLiteral",
-      "offset": 1565,
+      "offset": 1597,
       "length": 8,
       "value": "\"paused\""
     },
     {
       "filePath": "\/Users\/kian\/projects\/ios\/motiontag-sdk-ios\/MotionTagSDK\/Location\/General\/GeneralLocationManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 1400,
+      "offset": 1432,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/kian\/projects\/ios\/motiontag-sdk-ios\/MotionTagSDK\/Location\/General\/GeneralLocationManager.swift",
       "kind": "Array",
-      "offset": 1638,
+      "offset": 1670,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/kian\/projects\/ios\/motiontag-sdk-ios\/MotionTagSDK\/Location\/General\/GeneralLocationManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 2615,
+      "offset": 2639,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/kian\/projects\/ios\/motiontag-sdk-ios\/MotionTagSDK\/Location\/General\/GeneralLocationManager.swift",
       "kind": "Array",
-      "offset": 2681,
+      "offset": 2705,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/kian\/projects\/ios\/motiontag-sdk-ios\/MotionTagSDK\/Location\/General\/GeneralLocationManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 11400,
+      "offset": 11424,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/kian\/projects\/ios\/motiontag-sdk-ios\/MotionTagSDK\/Location\/General\/GeneralLocationManager.swift",
       "kind": "StringLiteral",
-      "offset": 12219,
+      "offset": 12243,
       "length": 31,
       "value": "\"com.motiontag.sdk.beaconUUIDs\""
     },
